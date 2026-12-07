@@ -1,0 +1,32 @@
+{
+  "sourceSnapshot": "https://web.archive.org/web/20250220234708/https://noblestudios.co.uk/",
+  "recovered": [
+    {
+      "local": "public/assets/Noble-Studios-Logo-grey.svg",
+      "original": "https://noblestudios.co.uk/wp-content/uploads/2021/04/Noble-Studios-Logo-grey.svg"
+    },
+    {
+      "local": "public/assets/brew.jpg",
+      "original": "https://noblestudios.co.uk/wp-content/uploads/2021/04/Brew-Tea-Co-english-breakfast-product-photography-button.jpg"
+    },
+    {
+      "local": "public/assets/stance.jpg",
+      "original": "https://noblestudios.co.uk/wp-content/uploads/2021/04/Stance-london-sock-product-photography.jpg"
+    },
+    {
+      "local": "public/assets/absolut.jpg",
+      "original": "https://noblestudios.co.uk/wp-content/uploads/2020/12/absolut-extrakt-vodka.jpg"
+    },
+    {
+      "local": "public/assets/yum-pankcakes-with-blueberries.jpg",
+      "original": "https://noblestudios.co.uk/wp-content/uploads/2020/12/yum-pankcakes-with-blueberries.jpg"
+    }
+  ],
+  "notRecovered": [
+    "2021/04/Noble-Studios-Overview.mp4",
+    "2024/11/3_Passionfruit_Martini_resize-1024x651.jpg",
+    "2021/04/Brew-Tea-Co-teabag-blue-photography.jpg",
+    "2021/04/Stance_NFL_sock_packshot-photography.jpg"
+  ],
+  "notes": "The unrecovered assets are omitted from the site. The historical gallery contained additional photographs; only a recovered selection is included. Case-study copy is paraphrased from the original archived portfolio pages."
+}

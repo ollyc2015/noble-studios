@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://noblestudios.co.uk/sitemap.xml
