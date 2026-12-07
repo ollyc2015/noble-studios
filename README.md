@@ -1,6 +1,6 @@
 # Noble Studios
 
-A standalone static rebuild of Noble Studios, recovered from the Wayback Machine snapshot supplied on 7 December 2026. This project is independent of Story Quest.
+A standalone static rebuild of Noble Studios, recovered from the Wayback Machine snapshot supplied on 7 December 2026. 
 
 ## Run locally
 
