@@ -52,4 +52,6 @@ The landing page features the owner-supplied `filmic_1080x1080_v1.mp4`, encoded 
 
 ### Festive soundtrack
 
-The supplied film's audio track was silent. The web version now includes a newly composed, synthesised 15-second music-box cue with soft chords. It uses no third-party recordings or samples and does not arrange an existing Christmas song. `scripts/make-festive-music.py` preserves the composition and synthesiser for optional regeneration (Python 3 standard library). The cue was mixed to -20 LUFS with AAC 128 kbps audio; video frames were copied without re-encoding. The explicit music button unmutes and starts playback after a visitor taps it. Native player controls remain available.
+The soundtrack uses the owner-supplied recording `Fairmile Road 2.m4a`. Its opening silence and recorded restart were excluded. A 15.6-second passage starting at 30.9 seconds was edited into a 15-second circular loop using a 0.6-second linear tail-to-head crossfade. Gentle high-pass (70 Hz), low-pass (14 kHz) and FFT noise reduction (6 dB) reduce recording noise. Loudness targets -20 LUFS / -2 dBTP, encoded as mono AAC 128 kbps. The video stream is copied without re-encoding. This replaces the synthesised cue; the original recording remains in Downloads and is not published separately. Recording quality limits how much detail can be recovered.
+
+The explicit music button unmutes and starts playback after a visitor taps it. Native player controls remain available.
