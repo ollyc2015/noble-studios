@@ -45,3 +45,7 @@ The original home page linked Brew Tea Co. and Stance to a demo domain; those li
 Before launch, the owner should review the copy, image selection and rights, confirm the Instagram handle, and finalise the privacy page with the selected hosting provider and actual email data handling. The original phone number has been omitted in favour of the requested email contact. Search metadata and the sitemap assume the final domain is `noblestudios.co.uk`; change these if the domain differs.
 
 The site itself sets no cookies, has no analytics and uses no browser storage. Vercel can process request logs as the hosting provider. A static build removes the WordPress/PHP runtime attack surface; domain, repository and hosting accounts still need to be maintained securely.
+
+## Featured Christmas film
+
+The landing page features the owner-supplied `filmic_1080x1080_v1.mp4`, encoded as a 1080×1080 H.264 MP4 with CRF 24, AAC 128 kbps audio and fast-start metadata. The portrait export was not included. The original supplied files remain in Downloads; only the web version and poster are committed. Native video controls provide pause, playback and sound. The film starts muted when visible unless reduced motion or browser data saving is enabled. If autoplay is blocked, the poster and play controls remain available. No external video embed or tracking is used.

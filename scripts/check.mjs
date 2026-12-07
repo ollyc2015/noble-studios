@@ -8,7 +8,7 @@ for(const file of files.filter(f=>f.endsWith('.html'))) {
  const html=await readFile(file,'utf8');
  assert.match(html,/<html lang="en-GB">/);
  assert.equal((html.match(/<h1[ >]/g)||[]).length,1,`${file}: needs one h1`);
- for (const match of html.matchAll(/(?:href|src|data-full)="([^"#]+)"/g)) {
+ for (const match of html.matchAll(/(?:href|src|data-full|poster)="([^"#]+)"/g)) {
   const url=match[1]; if(!url.startsWith('/'))continue;
   const target=path.join(root,url); let exists=false;
   try { const s=await stat(target); exists=s.isFile() || (s.isDirectory() && (await stat(path.join(target,'index.html'))).isFile()); } catch {}
