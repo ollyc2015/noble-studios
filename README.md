@@ -14,6 +14,7 @@ Open http://localhost:4173. To check and build:
 
 ```sh
 npm run check
+npm test
 npm run build
 npm run preview
 ```
@@ -30,7 +31,11 @@ The included `vercel.json` supplies build settings and security headers. Nothing
 
 ## Editing
 
-The finished source lives in `public/`: HTML pages, `styles.css`, `main.js`, and local `assets/`. Edit these directly; `npm run build` copies them to `dist/`. The scripts use only Node's standard library. The development server is for local previews, not production hosting.
+Page templates live in `src/pages/`. Shared navigation and contact/footer markup live in `src/partials/`, included with `{{header}}` and `{{footer}}`. The renderer sets the current navigation item automatically. Static assets (`styles.css`, `main.js`, images and video) live in `public/`. Edit these sources directly; do not edit generated `dist/` files.
+
+`npm run dev` renders templates on each page request, so source edits appear on refresh. `npm run build` renders into a temporary directory, validates all six pages and their local references, and replaces `dist/` only after validation passes. `npm run check` runs the same pipeline without replacing `dist/`. Build paths are relative to the scripts, independent of the working directory. Deployment remains plain HTML, CSS, JavaScript and media, with no server runtime or third-party dependencies.
+
+`npm test` exercises shared layout rendering and development/preview HTTP behavior, including streamed video ranges, HEAD requests and invalid requests. The local server streams assets and restricts access to its document root, including symlink targets. It is for local previews, not production hosting; Vercel supplies production security headers from `vercel.json`.
 
 Pages: home, showcase, gallery, Brew Tea Co. case study, Stance case study, and privacy. Every contact call to action uses `mailto:hello@noblestudios.co.uk`. Gallery images open in a native modal with Escape-to-close and focus restoration. Navigation remains available without JavaScript; the collapsible mobile menu and gallery enlargement use a small local script.
 

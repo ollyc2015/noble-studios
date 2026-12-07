@@ -1,7 +1,7 @@
 document.documentElement.classList.add('js');
 const menu = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.nav');
-menu?.addEventListener('click', () => {
+if (menu && nav) menu.addEventListener('click', () => {
   const open = menu.getAttribute('aria-expanded') !== 'true';
   menu.setAttribute('aria-expanded', String(open));
   menu.textContent = open ? 'Close' : 'Menu';
