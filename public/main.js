@@ -33,6 +33,7 @@ if (film && 'IntersectionObserver' in window) {
   // Once a visitor uses the player, leave playback entirely in their hands.
   film.addEventListener('pointerdown', () => { autoPlayAllowed = false; });
   film.addEventListener('keydown', () => { autoPlayAllowed = false; });
+  film.addEventListener('musicrequested', () => { autoPlayAllowed = false; });
   reducedMotion.addEventListener('change', event => {
     if (event.matches) { autoPlayAllowed = false; film.pause(); }
   });
@@ -44,4 +45,23 @@ if (film && 'IntersectionObserver' in window) {
   }, { threshold: 0.25 });
   visibility.observe(film);
   document.addEventListener('visibilitychange', () => { if (document.hidden) film.pause(); });
+}
+
+const filmSound = document.querySelector('.film-sound');
+if (film && filmSound) {
+  filmSound.hidden = false;
+  const updateSoundLabel = () => {
+    filmSound.textContent = film.muted || film.volume === 0 ? 'Turn music on' : 'Mute music';
+  };
+  film.addEventListener('volumechange', updateSoundLabel);
+  filmSound.addEventListener('click', () => {
+    film.dispatchEvent(new Event('musicrequested'));
+    const enable = film.muted || film.volume === 0;
+    film.muted = !enable;
+    if (enable) {
+      film.volume = 1;
+      film.play().catch(() => {});
+    }
+    updateSoundLabel();
+  });
 }

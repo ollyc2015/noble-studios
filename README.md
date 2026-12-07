@@ -49,3 +49,7 @@ The site itself sets no cookies, has no analytics and uses no browser storage. V
 ## Featured Christmas film
 
 The landing page features the owner-supplied `filmic_1080x1080_v1.mp4`, encoded as a 1080×1080 H.264 MP4 with CRF 24, AAC 128 kbps audio and fast-start metadata. The portrait export was not included. The original supplied files remain in Downloads; only the web version and poster are committed. Native video controls provide pause, playback and sound. The film starts muted when visible unless reduced motion or browser data saving is enabled. If autoplay is blocked, the poster and play controls remain available. No external video embed or tracking is used.
+
+### Festive soundtrack
+
+The supplied film's audio track was silent. The web version now includes a newly composed, synthesised 15-second music-box cue with soft chords. It uses no third-party recordings or samples and does not arrange an existing Christmas song. `scripts/make-festive-music.py` preserves the composition and synthesiser for optional regeneration (Python 3 standard library). The cue was mixed to -20 LUFS with AAC 128 kbps audio; video frames were copied without re-encoding. The explicit music button unmutes and starts playback after a visitor taps it. Native player controls remain available.
